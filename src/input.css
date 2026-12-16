@@ -1,0 +1,38 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@source "../*.php";
+@source "../inc/**/*.php";
+@source "../woocommerce/**/*.php";
+@source "../page-templates/**/*.php";
+@source "../assets/js/**/*.js";
+
+@theme {
+  --color-import-navy: var(--dg-primary, #1B2A6B);
+  --color-midnight-navy: var(--dg-navy, #0F1A47);
+  --color-whatsapp: var(--dg-whatsapp, #25D366);
+  --color-accent: var(--dg-accent, #1B2A6B);
+  --color-stone-surface: #FAFAF9;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+@keyframes dg-marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.dg-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: dg-marquee-scroll 34s linear infinite;
+}
+
+.dg-marquee-track:hover {
+  animation-play-state: paused;
+}

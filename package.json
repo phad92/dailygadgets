@@ -1,0 +1,14 @@
+{
+  "name": "dailygadget-theme",
+  "version": "2.1.0",
+  "private": true,
+  "description": "DailyGadget / RNH-inspired premium WooCommerce WordPress theme with compiled Tailwind CSS",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./assets/css/tailwind.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./src/input.css -o ./assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
